@@ -1,5 +1,113 @@
 [
   {
+    "id": 664092,
+    "datetime": "2026-12-21 21:59:21 +01:00",
+    "name": "21 december 21.55, Övrigt, Hallands län",
+    "summary": "Efter klockan 22:00 finns ingen presstalesperson i tjänst.",
+    "url": "/aktuellt/handelser/2026/december/21/21-december-21.55-ovrigt-hallands-lan/",
+    "type": "Övrigt",
+    "location": {
+      "name": "Hallands län",
+      "gps": "56.896681,12.803399"
+    }
+  },
+  {
+    "id": 664091,
+    "datetime": "2026-12-21 21:59:09 +01:00",
+    "name": "21 december 21.55, Övrigt, Västra Götalands län",
+    "summary": "Efter klockan 22:00 finns ingen presstalesperson i tjänst.",
+    "url": "/aktuellt/handelser/2026/december/21/21-december-21.55-ovrigt-vastra-gotalands-lan/",
+    "type": "Övrigt",
+    "location": {
+      "name": "Västra Götalands län",
+      "gps": "58.252793,13.059643"
+    }
+  },
+  {
+    "id": 664079,
+    "datetime": "2026-12-21 20:03:25 +01:00",
+    "name": "21 december 19.53, Brand, Malmö",
+    "summary": "Det brinner i ett fordon, Segevång.",
+    "url": "/aktuellt/handelser/2026/december/21/21-december-19.53-brand-malmo/",
+    "type": "Brand",
+    "location": {
+      "name": "Skåne län",
+      "gps": "55.990257,13.595769"
+    }
+  },
+  {
+    "id": 664086,
+    "datetime": "2026-12-21 21:10:45 +01:00",
+    "name": "21 december 20.30, Brand, Älvkarleby",
+    "summary": "Brand i flerfamiljshus, Skutskär.",
+    "url": "/aktuellt/handelser/2026/december/21/21-december-20.30-brand-alvkarleby/",
+    "type": "Brand",
+    "location": {
+      "name": "Uppsala län",
+      "gps": "60.009226,17.271459"
+    }
+  },
+  {
+    "id": 664088,
+    "datetime": "2026-12-21 21:16:03 +01:00",
+    "name": "21 december 21.08, Brand, Stockholm",
+    "summary": "Vittnesuppgifter gör gällande att det är en kraftig rökutveckling från ett flerfamiljshus i Hässelby gård.",
+    "url": "/aktuellt/handelser/2026/december/21/21-december-21.08-brand-stockholm/",
+    "type": "Brand",
+    "location": {
+      "name": "Stockholms län",
+      "gps": "59.602496,18.138438"
+    }
+  },
+  {
+    "id": 664072,
+    "datetime": "2026-12-21 18:41:23 +01:00",
+    "name": "21 december 17.55, Trafikolycka, Umeå",
+    "summary": "Larm om påkörd person på Östra Ersboda.",
+    "url": "/aktuellt/handelser/2026/december/21/21-december-17.55-trafikolycka-umea/",
+    "type": "Trafikolycka",
+    "location": {
+      "name": "Västerbottens län",
+      "gps": "65.333731,16.516169"
+    }
+  },
+  {
+    "id": 664089,
+    "datetime": "2026-12-21 21:27:53 +01:00",
+    "name": "21 december 20.35, Brand, Örebro",
+    "summary": "En brand har utbrutit i en lägenhet på Södermalm",
+    "url": "/aktuellt/handelser/2026/december/21/21-december-20.35-brand-orebro/",
+    "type": "Brand",
+    "location": {
+      "name": "Örebro län",
+      "gps": "59.535036,15.006573"
+    }
+  },
+  {
+    "id": 664087,
+    "datetime": "2026-12-21 21:14:41 +01:00",
+    "name": "21 december 16.33, Våld/hot mot tjänsteman, Sundsvall",
+    "summary": "Man misstänks för bruk av narkotika och våldsamt motstånd.",
+    "url": "/aktuellt/handelser/2026/december/21/21-december-16.33-valdhot-mot-tjansteman-sundsvall/",
+    "type": "Våld/hot mot tjänsteman",
+    "location": {
+      "name": "Västernorrlands län",
+      "gps": "63.427647,17.729244"
+    }
+  },
+  {
+    "id": 664085,
+    "datetime": "2026-12-21 21:02:23 +01:00",
+    "name": "21 december 20.11, Brand, Umeå",
+    "summary": "Brand i soprum på Ersboda.",
+    "url": "/aktuellt/handelser/2026/december/21/21-december-20.11-brand-umea/",
+    "type": "Brand",
+    "location": {
+      "name": "Västerbottens län",
+      "gps": "65.333731,16.516169"
+    }
+  },
+  {
     "id": 664077,
     "datetime": "2026-12-21 19:40:20 +01:00",
     "name": "21 december 19.19, Trafikolycka, Bromölla",
@@ -57,18 +165,6 @@
     "location": {
       "name": "Jämtlands län",
       "gps": "63.171192,14.95918"
-    }
-  },
-  {
-    "id": 664079,
-    "datetime": "2026-12-21 20:03:25 +01:00",
-    "name": "21 december 19.53, Brand, Malmö",
-    "summary": "Det brinner i ett fordon, Segevång.",
-    "url": "/aktuellt/handelser/2026/december/21/21-december-19.53-brand-malmo/",
-    "type": "Brand",
-    "location": {
-      "name": "Skåne län",
-      "gps": "55.990257,13.595769"
     }
   },
   {
@@ -150,18 +246,6 @@
     "summary": "Misstänkt drograttfylleri på Universitetsområdet.",
     "url": "/aktuellt/handelser/2026/december/21/21-december-15.57-rattfylleri-umea/",
     "type": "Rattfylleri",
-    "location": {
-      "name": "Västerbottens län",
-      "gps": "65.333731,16.516169"
-    }
-  },
-  {
-    "id": 664072,
-    "datetime": "2026-12-21 18:41:23 +01:00",
-    "name": "21 december 17.55, Trafikolycka, Umeå",
-    "summary": "Larm om påkörd person på Östra Ersboda.",
-    "url": "/aktuellt/handelser/2026/december/21/21-december-17.55-trafikolycka-umea/",
-    "type": "Trafikolycka",
     "location": {
       "name": "Västerbottens län",
       "gps": "65.333731,16.516169"
@@ -5913,90 +5997,6 @@
     "location": {
       "name": "Hallands län",
       "gps": "56.896681,12.803399"
-    }
-  },
-  {
-    "id": 663000,
-    "datetime": "2026-12-14 7:00:04 +01:00",
-    "name": "14 december 07.00, Sammanfattning natt, Västra Götalands län",
-    "summary": "Dagens presstalesperson är på plats. Nedan följer ett urval av nattens händelser.",
-    "url": "/aktuellt/handelser/2026/december/14/14-december-07.00-sammanfattning-natt-vastra-gotalands-lan/",
-    "type": "Sammanfattning natt",
-    "location": {
-      "name": "Västra Götalands län",
-      "gps": "58.252793,13.059643"
-    }
-  },
-  {
-    "id": 662999,
-    "datetime": "2026-12-14 6:59:28 +01:00",
-    "name": "14 december 06.36, Trafikolycka, Burlöv",
-    "summary": "Singeolycka med personbil på E6.",
-    "url": "/aktuellt/handelser/2026/december/14/14-december-06.36-trafikolycka-burlov/",
-    "type": "Trafikolycka",
-    "location": {
-      "name": "Skåne län",
-      "gps": "55.990257,13.595769"
-    }
-  },
-  {
-    "id": 662998,
-    "datetime": "2026-12-14 6:51:32 +01:00",
-    "name": "13 december 23.12, Rattfylleri, Kalmar",
-    "summary": "Man i 20-årsåldrn misstänkts för drograttfylleri.",
-    "url": "/aktuellt/handelser/2026/december/13/13-december-23.12-rattfylleri-kalmar/",
-    "type": "Rattfylleri",
-    "location": {
-      "name": "Kalmar län",
-      "gps": "57.235016,16.184935"
-    }
-  },
-  {
-    "id": 662997,
-    "datetime": "2026-12-14 6:29:28 +01:00",
-    "name": "13 december 22.13, Misshandel, Malmö",
-    "summary": "Man i 40-årsåldern blir misshandlad.",
-    "url": "/aktuellt/handelser/2026/december/13/13-december-22.13-misshandel-malmo/",
-    "type": "Misshandel",
-    "location": {
-      "name": "Skåne län",
-      "gps": "55.990257,13.595769"
-    }
-  },
-  {
-    "id": 662996,
-    "datetime": "2026-12-14 2:34:21 +01:00",
-    "name": "14 december 02.25, Trafikolycka, singel, Skellefteå",
-    "summary": "Trafikolycka, Finnfors",
-    "url": "/aktuellt/handelser/2026/december/14/14-december-02.25-trafikolycka-singel-skelleftea/",
-    "type": "Trafikolycka, singel",
-    "location": {
-      "name": "Västerbottens län",
-      "gps": "65.333731,16.516169"
-    }
-  },
-  {
-    "id": 662993,
-    "datetime": "2026-12-13 19:49:02 +01:00",
-    "name": "13 december 19.38, Trafikolycka, Ängelholm",
-    "summary": "Personbil i olycka, Kulltorp",
-    "url": "/aktuellt/handelser/2026/december/13/13-december-19.38-trafikolycka-angelholm/",
-    "type": "Trafikolycka",
-    "location": {
-      "name": "Skåne län",
-      "gps": "55.990257,13.595769"
-    }
-  },
-  {
-    "id": 662992,
-    "datetime": "2026-12-13 16:58:07 +01:00",
-    "name": "13 december 16.46, Brand, Hässleholm",
-    "summary": "Brand i villa, Bjärnum.",
-    "url": "/aktuellt/handelser/2026/december/13/13-december-16.46-brand-hassleholm/",
-    "type": "Brand",
-    "location": {
-      "name": "Skåne län",
-      "gps": "55.990257,13.595769"
     }
   }
 ]
